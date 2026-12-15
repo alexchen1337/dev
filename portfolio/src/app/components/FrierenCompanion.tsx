@@ -71,7 +71,6 @@ export default function FrierenCompanion() {
         type="button"
         className="frieren-button"
         aria-label={reduced ? 'Change Frieren’s pose' : 'Spin Frieren faster'}
-        aria-describedby="frieren-hint"
         onPointerMove={(event) => {
           if (reduced || event.pointerType !== 'mouse') return;
           const bounds = event.currentTarget.getBoundingClientRect();
@@ -86,7 +85,6 @@ export default function FrierenCompanion() {
             className="frieren-frames" style={{ x: offset }} draggable={false} />
         </span>
       </motion.button>
-      <span id="frieren-hint" className="frieren-hint">{reduced ? 'tap to change pose' : 'click to spin faster'}</span>
     </div>
   );
 }
