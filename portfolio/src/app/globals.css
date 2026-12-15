@@ -726,6 +726,85 @@ p {
   height: 18px;
 }
 
+.home-page .home-project-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--home-row-pad-y) var(--home-row-pad-x);
+  margin: 2px 0;
+  border-radius: var(--pill-radius);
+  color: var(--foreground);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-page .home-project-row:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--hover-fg);
+}
+
+.home-page .home-project-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.home-project-row__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.home-project-row__name {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--home-copy-size);
+  font-weight: 600;
+  letter-spacing: var(--section-label-tracking);
+  line-height: 1.4;
+}
+
+.home-project-row__logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.home-project-row__name .elastic-arrow {
+  margin-left: -3px;
+  color: var(--dim);
+  transition: color 150ms ease;
+}
+
+.home-page .home-project-row:hover .home-project-row__name .elastic-arrow {
+  color: var(--hover-fg);
+}
+
+.home-project-row__date {
+  flex-shrink: 0;
+  text-align: right;
+  color: var(--dim);
+  white-space: nowrap;
+  transition: color 150ms ease;
+}
+
+.home-page .home-project-row:hover .home-project-row__date {
+  color: var(--muted);
+}
+
+.home-project-row__description {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
 @media (max-width: 600px) {
   body:has(.home-page) {
     --waves-height: clamp(100px, 16svh, 132px);
@@ -829,6 +908,37 @@ p {
     letter-spacing: 0;
     white-space: nowrap;
     color: var(--muted);
+  }
+
+  .home-page .home-project-row {
+    gap: 4px;
+    padding: 14px 0;
+    margin: 0;
+    border-radius: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .home-page .home-project-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .home-project-row__name {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .home-project-row__date {
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  .home-project-row__description {
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 1.5;
   }
 
   .home-misc {
@@ -1048,10 +1158,10 @@ button:focus-visible, a:focus-visible, .home-page__name:focus-visible {
   outline: 2px solid var(--halftone-ink);
   outline-offset: 5px;
 }
-button:active, .pill-link:active, .home-experience-row:active {
+button:active, .pill-link:active, .home-experience-row:active, .home-project-row:active {
   scale: 0.97;
 }
-button, .pill-link, .home-experience-row { transition: scale 220ms var(--spring-ease), background 150ms ease, color 150ms ease; }
+button, .pill-link, .home-experience-row, .home-project-row { transition: scale 220ms var(--spring-ease), background 150ms ease, color 150ms ease; }
 .home-social-link { transition: opacity 180ms ease, transform 280ms var(--spring-ease), scale 220ms var(--spring-ease); }
 .home-social-link:hover { transform: translateY(-2px) rotate(-4deg); }
 .home-page__name { overflow: visible; }
@@ -1127,9 +1237,9 @@ button, .pill-link, .home-experience-row { transition: scale 220ms var(--spring-
   .micro-link::after { display: none; }
   .paper-boat, .email-copy-icon, .email-flap, .email-check { animation: none !important; }
   .email-check { stroke-dashoffset: 0; }
-  .wave-footer, .home-social-link, button, .pill-link, .home-experience-row { transition: none; }
+  .wave-footer, .home-social-link, button, .pill-link, .home-experience-row, .home-project-row, .home-project-row__date, .home-project-row__name .elastic-arrow { transition: none; }
   .home-social-link:hover, .header-back-link:hover .header-back-link__arrow { transform: none; }
-  button:active, .pill-link:active, .home-experience-row:active { scale: 1; }
+  button:active, .pill-link:active, .home-experience-row:active, .home-project-row:active { scale: 1; }
 }
 
 .container { z-index: 1; }
