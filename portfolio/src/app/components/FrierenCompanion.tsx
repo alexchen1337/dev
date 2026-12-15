@@ -69,7 +69,7 @@ export default function FrierenCompanion() {
     <div className="frieren-companion">
       <motion.button
         type="button"
-        className="home-page__avatar-link frieren-button"
+        className="frieren-button"
         aria-label={reduced ? 'Change Frieren’s pose' : 'Spin Frieren faster'}
         aria-describedby="frieren-hint"
         onPointerMove={(event) => {
@@ -81,7 +81,7 @@ export default function FrierenCompanion() {
         onClick={boost}
         style={{ rotate: reduced ? 0 : rotate }}
       >
-        <span className="home-page__avatar frieren-viewport" aria-hidden="true">
+        <span className="frieren-viewport" aria-hidden="true">
           <motion.img src="/frieren-frames.png" alt="" width={1200} height={179}
             className="frieren-frames" style={{ x: offset }} draggable={false} />
         </span>
