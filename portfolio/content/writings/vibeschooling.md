@@ -13,7 +13,7 @@ i think computer science education needs to fundamentally change. i don’t have
 
 i can tell you my time working at Melius and Google was a far greater experience than any education could have probably gotten me. personally, i think the degree is obsolete and doesn’t provide signal to employers. AI is simply changing the landscape of software engineering work in such a way that traditional universities cannot keep up with
 
-i think if i was to start school right now, i’d probably optimize even heavier for internships and only scrape by for grades. i only adopted the philosophy properly my first year of junior year (so 1.5 years ago), and it’s been working wonders so far. you basically get a head start to your peers (salary, work experience) while getting the same degree
+i think if i was to start school right now, i’d probably optimize even heavier for internships and only scrape by for grades. i only adopted the philosophy properly when i started junior year (so 1.5 years ago), and it’s been working wonders so far. you basically get a head start to your peers (salary, work experience) while getting the same degree
 
 i think Waterloo has a great system for this; as a student, you must complete a certain amount of internships/co-ops as a prerequisite to graduate. this prepares the average Waterloo student to be a better engineer than most other American universities, and i think this system works well in an age of AI
 
