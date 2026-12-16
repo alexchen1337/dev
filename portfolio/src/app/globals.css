@@ -452,6 +452,10 @@ p {
 .writings-markdown .writings-photo-wide {
   margin-bottom: 2.5rem;
 }
+.writings-markdown .writings-photo-portrait {
+  max-width: 420px;
+  margin: 2rem auto 0;
+}
 .writings-markdown .writings-photo-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
